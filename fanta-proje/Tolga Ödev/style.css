@@ -1,0 +1,269 @@
+/* GENEL AYARLAR */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0964b9;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* ================= HEADER ================= */
+.header {
+  background: #e4860d;
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  height: 60px;
+}
+
+/* SOL TARAF (LOGO + MENÜ) */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+/* LOGO */
+.logo img {
+  height: 40px;
+  display: block;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0A4FB3;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #ffffff;
+}
+
+/* SAĞ TARAF (LOGIN / SIGN UP + USER ICON) */
+.header-right {
+  margin-left: auto;   /* 🔥 TAM SAĞA YASLAR */
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* LOGIN / SIGN UP */
+.auth-link {
+  text-decoration: none;
+  font-size: 1rem;       /* 🔥 menüyle aynı */
+  font-weight: 600;      /* 🔥 menüyle aynı */
+  color: #0A4FB3;
+  transition: color 0.3s;
+}
+
+.auth-link:hover {
+  color: #ffffff;
+}
+
+.auth-link.signup {
+  background-color: #0A4FB3;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  transition: background-color 0.3s;
+}
+
+.auth-link.signup:hover {
+  background-color: #063a86;
+}
+
+/* USER ICON */
+.user-icon {
+  height: 26px;
+  cursor: pointer;
+}
+
+
+/* NAV */
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0A4FB3;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #ffffff;
+}
+/* LOGIN / SIGN UP */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.auth-link {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #0A4FB3;
+  transition: color 0.3s;
+}
+
+.auth-link:hover {
+  color: #ffffff;
+}
+
+.auth-link.signup {
+  background-color: #0A4FB3;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: background-color 0.3s;
+}
+
+.auth-link.signup:hover {
+  background-color: #063a86;
+}
+
+/* USER ICON */
+.user-icon {
+  height: 26px;
+  cursor: pointer;
+}
+
+/* ================= HERO ================= */
+.hero {
+  height: calc(100vh - 60px);
+  background-image:
+    linear-gradient(rgba(9, 100, 185, 0.65), rgba(9, 100, 185, 0.65)),
+    url("images/hero-fanta.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 5rem;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.hero-btn {
+  background-color: #FF7A00;
+  color: #fff;
+  padding: 12px 28px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: #e65c00;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background-color: #1A1A1A;
+  color: #ffffff;
+  padding: 3rem 4rem 1.5rem;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-brand h3 {
+  color: #FF7A00;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer-brand p {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+.footer-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #FF7A00;
+}
+
+/* SOSYAL MEDYA İKONLARI */
+.footer-social {
+  display: flex;
+  gap: 1.2rem;
+}
+
+.footer-social a {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255,255,255,0.1);
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.footer-social img {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-social a:hover {
+  background-color: #FF7A00;
+  transform: translateY(-6px) scale(1.1);
+}
+
+/* ALT KISIM */
+.footer-bottom {
+  margin-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
